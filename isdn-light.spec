@@ -1,7 +1,7 @@
 Summary:	Networking with the isdn subsystem, light version
 Name:		isdn-light
 Version:	0.8
-Release:	35
+Release:	36
 License:	GPLv2
 Group:		System/Kernel and hardware
 Url:		https://cvs.mandriva.com
